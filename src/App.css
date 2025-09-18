@@ -1,38 +1,77 @@
-.App {
+/* Header */
+.header {
+  background: linear-gradient(135deg, #001529, #003a8c);
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  margin-bottom: 20px;
+  border-radius: 0 0 20px 20px;
+}
+
+/* Add User Button */
+.add-user-btn {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.add-user-btn .ant-btn {
+  padding: 0 25px;
+  height: 45px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #1890ff, #40a9ff);
+  border: none;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.add-user-btn .ant-btn:hover {
+  background: linear-gradient(135deg, #40a9ff, #69c0ff);
+  transform: scale(1.05);
+}
+
+/* User Grid */
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 0 40px 40px 40px;
+}
+
+/* Card Styling */
+.ant-card {
+  border-radius: 12px !important;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  background-color: #ffffff;
+  padding: 20px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.ant-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Action Buttons at bottom of card */
+.card-actions {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  justify-content: space-around;
+  margin-top: 15px;
 }
 
-.App-link {
-  color: #61dafb;
+.card-actions svg {
+  cursor: pointer;
+  transition: transform 0.2s;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.card-actions svg:hover {
+  transform: scale(1.2);
+  color: #1890ff;
 }
